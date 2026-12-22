@@ -17,17 +17,42 @@
                   {
                       "id":  "lumenwake",
                       "title":  "LUMENWAKE",
-                      "version":  "1.3.3",
+                      "version":  "1.3.4",
                       "exe":  {
 
                               },
                       "pack":  "LUMENWAKE.pck",
                       "engine":  "4.5",
                       "icon":  "games/lumenwake/icon.ico",
-                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.3.3-nexa.zip",
-                      "size":  6987658,
-                      "sha256":  "a807913ed0957c1c4fa002b0cbba81c2aa200a0f4137cb51d4ec1fd714664f21",
+                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.3.4-nexa.zip",
+                      "size":  6988505,
+                      "sha256":  "ad7599e60520ab5cfe38a75a17d8b432ff06ffa4c109512c041f7038adb6ed41",
                       "changes":  [
+                                      {
+                                          "version":  "1.3.4",
+                                          "list":  {
+                                                       "en":  [
+                                                                  "Scylla, the wave 10 boss: her rings now have six gaps instead of one, so you can dodge every ring",
+                                                                  "The rings fade out near the boss and no longer cross the whole map",
+                                                                  "The Shockwave of other bosses changed the same way"
+                                                              ],
+                                                       "uk":  [
+                                                                  "Сцилла, бос 10-ї хвилі: у її кільцях тепер шість проходів замість одного, тож ухилитися можна від кожного",
+                                                                  "Кільця гаснуть недалеко від боса й більше не летять через усю карту",
+                                                                  "Так само змінилася «Ударна хвиля» інших босів"
+                                                              ],
+                                                       "pl":  [
+                                                                  "Scylla, boss 10. fali: jej kręgi mają teraz sześć luk zamiast jednej, więc każdego da się uniknąć",
+                                                                  "Kręgi gasną niedaleko bossa i nie lecą już przez całą mapę",
+                                                                  "Tak samo zmieniła się Fala uderzeniowa innych bossów"
+                                                              ],
+                                                       "ru":  [
+                                                                  "Сцилла, босс 10-й волны: в её кольцах теперь шесть проходов вместо одного, увернуться можно от каждого",
+                                                                  "Кольца гаснут недалеко от босса и больше не летят через всю карту",
+                                                                  "Так же изменилась «Ударная волна» других боссов"
+                                                              ]
+                                                   }
+                                      },
                                       {
                                           "version":  "1.3.3",
                                           "list":  {
