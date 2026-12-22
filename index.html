@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexa</title>
+<meta name="description" content="Nexa: a small library of Windows games. Choose, install and play.">
+<meta name="theme-color" content="#0b0712">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+ <a class="brand" href="#/"><img src="logo.svg" alt="" width="38" height="38"><span>Nexa</span></a>
+ <nav>
+  <select id="lang"></select>
+  <a class="small" id="get" download></a>
+ </nav>
+</header>
+<main id="page" tabindex="-1"><noscript>Enable JavaScript to see the games.</noscript></main>
+<dialog id="viewer"><form method="dialog"><button id="close"></button></form><img alt=""></dialog>
+<script src="catalog.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

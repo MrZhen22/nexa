@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Nexa">
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1250"/><stop offset=".55" stop-color="#120922"/><stop offset="1" stop-color="#07040d"/></linearGradient>
+  <linearGradient id="left" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f5bff"/><stop offset="1" stop-color="#4a1fa8"/></linearGradient>
+  <linearGradient id="slash" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0e6ff"/><stop offset="1" stop-color="#9a66ff"/></linearGradient>
+  <linearGradient id="right" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2bc4"/><stop offset="1" stop-color="#8f5bff"/></linearGradient>
+ </defs>
+ <rect x="4" y="4" width="248" height="248" rx="58" fill="url(#bg)" stroke="#5b34a6" stroke-width="4"/>
+ <path d="M58 62h40v134H58z" fill="url(#left)"/>
+ <path d="M158 112h40v84h-40z" fill="url(#right)"/>
+ <path d="M58 62h46l94 134h-46z" fill="url(#slash)"/>
+ <path d="M178 46l26 26-26 26-26-26z" fill="#e7d8ff"/>
+</svg>
