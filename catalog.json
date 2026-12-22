@@ -3,9 +3,16 @@
     "installer":  {
                       "file":  "https://github.com/MrZhen22/nexa/releases/download/files/Nexa.zip",
                       "version":  "2.0.0",
-                      "size":  76913226,
-                      "sha256":  "7be2cbc9534acac30523e42649f629b26ffcfd43b97322e9f765f1928fbb0291"
+                      "size":  76914659,
+                      "sha256":  "562415c2a1b5ea723c59f6500aeb28d8aa58f6d57e1132c55a2e1d6ed67ce86b"
                   },
+    "app":  {
+                "file":  "nexa.pck",
+                "version":  "2.0.0",
+                "engine":  "4.5",
+                "size":  48552,
+                "sha256":  "86b5149bf226144d65699947c7f4541b84eeabccc678c18bd75fda41a00a797d"
+            },
     "games":  [
                   {
                       "id":  "lumenwake",

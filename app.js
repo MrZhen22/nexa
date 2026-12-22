@@ -15,7 +15,7 @@
         ['Download and extract', 'Save the Nexa archive and extract all of it to an ordinary folder, such as Documents.'],
         ['Open Nexa.exe', 'You will see every available game with a short description and its size.'],
         ['Press Install', 'Nexa downloads the game, checks that the file is intact and puts a shortcut on your desktop.']],
-      can: 'What Nexa does', list: ['Installs, updates and removes games', 'Shows when a newer version of a game is out', 'Keeps your progress when you update or remove a game', 'Works in English, Ukrainian, Polish and Russian', 'Needs no account and no administrator rights'],
+      can: 'What Nexa does', list: ['Installs and removes games with one button', 'Updates itself and your games each time you open it', 'Keeps your progress when you update or remove a game', 'Works in English, Ukrainian, Polish and Russian', 'Needs no account and no administrator rights'],
       faq: 'Questions', qa: [
         ['Is it free?', 'Yes. Nexa and the games on this page are free to download.'],
         ['Do I need the internet?', 'Only to see the list of games and download them. Each game’s page says whether the game itself needs it.'],
@@ -36,7 +36,7 @@
         ['Скачай і розпакуй', 'Збережи архів Nexa й розпакуй його повністю у звичайну папку, наприклад у Документи.'],
         ['Відкрий Nexa.exe', 'Там буде список усіх ігор із коротким описом і розміром.'],
         ['Натисни «Встановити»', 'Nexa скачає гру, перевірить, чи файл цілий, і покладе ярлик на робочий стіл.']],
-      can: 'Що вміє Nexa', list: ['Встановлює, оновлює та видаляє ігри', 'Показує, коли вийшла нова версія гри', 'Зберігає твій прогрес після оновлення чи видалення гри', 'Працює українською, англійською, польською та російською', 'Не потребує акаунта і прав адміністратора'],
+      can: 'Що вміє Nexa', list: ['Встановлює й видаляє ігри однією кнопкою', 'Сама оновлює себе та встановлені ігри, коли її відкривають', 'Зберігає твій прогрес після оновлення чи видалення гри', 'Працює українською, англійською, польською та російською', 'Не потребує акаунта і прав адміністратора'],
       faq: 'Запитання', qa: [
         ['Це безкоштовно?', 'Так. Nexa та ігри на цій сторінці можна скачати безкоштовно.'],
         ['Чи потрібен інтернет?', 'Лише щоб побачити список ігор і скачати їх. Чи потрібен він самій грі, написано на її сторінці.'],
@@ -57,7 +57,7 @@
         ['Pobierz i rozpakuj', 'Zapisz archiwum Nexa i rozpakuj je w całości do zwykłego folderu, na przykład do Dokumentów.'],
         ['Otwórz Nexa.exe', 'Zobaczysz listę gier z krótkim opisem i rozmiarem.'],
         ['Naciśnij „Zainstaluj”', 'Nexa pobierze grę, sprawdzi, czy plik jest cały, i umieści skrót na pulpicie.']],
-      can: 'Co potrafi Nexa', list: ['Instaluje, aktualizuje i usuwa gry', 'Pokazuje, kiedy jest nowsza wersja gry', 'Zachowuje postępy po aktualizacji lub usunięciu gry', 'Działa po polsku, angielsku, ukraińsku i rosyjsku', 'Nie wymaga konta ani uprawnień administratora'],
+      can: 'Co potrafi Nexa', list: ['Instaluje i usuwa gry jednym przyciskiem', 'Po otwarciu sama aktualizuje siebie i zainstalowane gry', 'Zachowuje postępy po aktualizacji lub usunięciu gry', 'Działa po polsku, angielsku, ukraińsku i rosyjsku', 'Nie wymaga konta ani uprawnień administratora'],
       faq: 'Pytania', qa: [
         ['Czy to jest darmowe?', 'Tak. Nexę i gry z tej strony można pobrać za darmo.'],
         ['Czy potrzebny jest internet?', 'Tylko do wyświetlenia listy gier i ich pobrania. Na stronie gry jest informacja, czy ona sama go potrzebuje.'],
@@ -78,7 +78,7 @@
         ['Скачай и распакуй', 'Сохрани архив Nexa и распакуй его целиком в обычную папку, например в Документы.'],
         ['Открой Nexa.exe', 'Там будет список всех игр с коротким описанием и размером.'],
         ['Нажми «Установить»', 'Nexa скачает игру, проверит, что файл цел, и положит ярлык на рабочий стол.']],
-      can: 'Что умеет Nexa', list: ['Устанавливает, обновляет и удаляет игры', 'Показывает, когда вышла новая версия игры', 'Сохраняет прогресс после обновления или удаления игры', 'Работает на русском, английском, украинском и польском', 'Не требует аккаунта и прав администратора'],
+      can: 'Что умеет Nexa', list: ['Устанавливает и удаляет игры одной кнопкой', 'Сама обновляет себя и установленные игры при открытии', 'Сохраняет прогресс после обновления или удаления игры', 'Работает на русском, английском, украинском и польском', 'Не требует аккаунта и прав администратора'],
       faq: 'Вопросы', qa: [
         ['Это бесплатно?', 'Да. Nexa и игры на этой странице можно скачать бесплатно.'],
         ['Нужен ли интернет?', 'Только чтобы увидеть список игр и скачать их. Нужен ли он самой игре, написано на её странице.'],
