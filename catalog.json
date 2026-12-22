@@ -2,37 +2,78 @@
     "name":  "Nexa",
     "installer":  {
                       "file":  "https://github.com/MrZhen22/nexa/releases/download/files/Nexa.zip",
-                      "version":  "2.1.0",
-                      "size":  76920910,
-                      "sha256":  "dba206da68c1c5853fa8fc55d0aabc326699b1993d2713fd018a97d75e5426ac"
+                      "version":  "2.2.0",
+                      "size":  76930612,
+                      "sha256":  "a527385b6fb2256d10c23adcb8b004004350aba869c4d67fd59437ab6b5a93a0"
                   },
     "app":  {
                 "file":  "nexa.pck",
-                "version":  "2.1.0",
+                "version":  "2.2.0",
                 "engine":  "4.5",
-                "size":  54792,
-                "sha256":  "6f1ddfd0b1efacf25f2032cc2af9390abf62c6559a9e1ce56aac5fe192925e5f"
+                "size":  69116,
+                "sha256":  "ced835cb1d56949a2cb9599d82b29e643646ca982f7b162e58c30c6828a35622"
             },
     "games":  [
                   {
                       "id":  "lumenwake",
                       "title":  "LUMENWAKE",
-                      "version":  "1.2.1",
+                      "version":  "1.3.0",
                       "exe":  {
 
                               },
                       "pack":  "LUMENWAKE.pck",
                       "engine":  "4.5",
                       "icon":  "games/lumenwake/icon.ico",
-                      "file":  "games/lumenwake/lumenwake-1.2.1-nexa.zip",
-                      "size":  6973922,
-                      "sha256":  "14cb384709daa08174caa5f6002fa68e6de83bf8982baf4bb3e2e64d2b7ea98b",
+                      "file":  "games/lumenwake/lumenwake-1.3.0-nexa.zip",
+                      "size":  6986060,
+                      "sha256":  "0a696f5cb046d727109c3fba95b9f9fa4862778d95ad2d408502c8f86ae4976e",
                       "zip":  {
                                   "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.2.0.zip",
                                   "version":  "1.2.0",
-                                  "size":  40879698
+                                  "size":  40891834
                               },
                       "changes":  [
+                                      {
+                                          "version":  "1.3.0",
+                                          "list":  {
+                                                       "en":  [
+                                                                  "The underground opens after you defeat all 20 bosses: leave victorious or go down for 20 much harder waves",
+                                                                  "Underground bosses are stronger, and the Lord of the Abyss waits at the very end",
+                                                                  "New boss entrances and deaths, with sound and animation",
+                                                                  "A sound when your hero is hit",
+                                                                  "The ice wall now has two gaps, so it is easier to dodge",
+                                                                  "Hero attributes and card bonuses are shown as numbers, and healing has its own row",
+                                                                  "The heroes unlocked underground, OPAL, NIVA, CINDER and NOX, are much stronger"
+                                                              ],
+                                                       "uk":  [
+                                                                  "Підземелля відкривається після перемоги над усіма 20 босами: можна вийти з перемогою або спуститися до 20 набагато важчих хвиль",
+                                                                  "Підземні боси стали сильнішими, а в самому кінці чекає Володар безодні",
+                                                                  "Нова поява і смерть босів зі звуком та анімацією",
+                                                                  "Звук, коли героя б’ють",
+                                                                  "У крижаній стіні тепер дві дірки, тож ухилитися легше",
+                                                                  "Характеристики героя й бонуси карток показані числами, додано рядок «Хіл»",
+                                                                  "Герої за підземелля, OPAL, NIVA, CINDER і NOX, стали значно сильнішими"
+                                                              ],
+                                                       "pl":  [
+                                                                  "Podziemia otwierają się po pokonaniu wszystkich 20 bossów: możesz wyjść ze zwycięstwem albo zejść do 20 znacznie trudniejszych fal",
+                                                                  "Podziemne bossy są silniejsze, a na samym końcu czeka Władca Otchłani",
+                                                                  "Nowe wejścia i śmierć bossów z dźwiękiem i animacją",
+                                                                  "Dźwięk, gdy bohater obrywa",
+                                                                  "Lodowa ściana ma teraz dwie luki, więc łatwiej jej uniknąć",
+                                                                  "Statystyki bohatera i premie z kart są podane liczbami, a leczenie ma własny wiersz",
+                                                                  "Bohaterowie z podziemi, OPAL, NIVA, CINDER i NOX, są znacznie silniejsi"
+                                                              ],
+                                                       "ru":  [
+                                                                  "Подземелье открывается после победы над всеми 20 боссами: можно выйти с победой или спуститься к 20 гораздо более трудным волнам",
+                                                                  "Подземные боссы стали сильнее, а в самом конце ждёт Повелитель бездны",
+                                                                  "Новое появление и смерть боссов со звуком и анимацией",
+                                                                  "Звук, когда героя бьют",
+                                                                  "В ледяной стене теперь две дыры, поэтому увернуться легче",
+                                                                  "Характеристики героя и бонусы карточек показаны числами, добавлена строка «Хил»",
+                                                                  "Герои за подземелье, OPAL, NIVA, CINDER и NOX, стали намного сильнее"
+                                                              ]
+                                                   }
+                                      },
                                       {
                                           "version":  "1.2.1",
                                           "list":  {
@@ -122,12 +163,20 @@
                                   ],
                       "cover":  "games/lumenwake/cover.jpg",
                       "shots":  [
-                                    "games/lumenwake/shots/01-Lumenwake.jpg",
+                                    "games/lumenwake/shots/01-Boss-arrives.jpg",
                                     "games/lumenwake/shots/02-Heroes.jpg",
-                                    "games/lumenwake/shots/04-Horde.jpg",
-                                    "games/lumenwake/shots/05-Guardian.jpg",
-                                    "games/lumenwake/shots/06-Rift.jpg",
-                                    "games/lumenwake/shots/07-Underground.jpg"
+                                    "games/lumenwake/shots/03-Horde.jpg",
+                                    "games/lumenwake/shots/05-Lasers.jpg",
+                                    "games/lumenwake/shots/06-Battle.jpg",
+                                    "games/lumenwake/shots/07-Boss-falls.jpg",
+                                    "games/lumenwake/shots/08-Choice.jpg",
+                                    "games/lumenwake/shots/09-Shop.jpg",
+                                    "games/lumenwake/shots/10-Underground.jpg",
+                                    "games/lumenwake/shots/11-Lord-arrives.jpg",
+                                    "games/lumenwake/shots/12-Lord-of-the-Abyss.jpg",
+                                    "games/lumenwake/shots/13-Powers.jpg",
+                                    "games/lumenwake/shots/14-Bosses.jpg",
+                                    "games/lumenwake/shots/15-Menu.jpg"
                                 ],
                       "genre":  {
                                     "en":  "Survival roguelite",
@@ -142,10 +191,10 @@
                                       "ru":  "Проведи лисёнка через лес, где на каждой волне ждёт новый босс."
                                   },
                       "description":  {
-                                          "en":  "Your hero attacks automatically while you dodge volleys and pick an upgrade at every level. Between waves a shop opens, where you buy sigils, improve them and merge matching ones.\nThe map is random every run. Each one hides an entrance to an underground world with 20 waves and a ruler of its own.\nVictories and achievements unlock new heroes. If you leave in the middle of a run, you can continue it later.",
-                                          "uk":  "Герой атакує сам, а ти ухиляєшся від залпів і на кожному рівні обираєш покращення. Між хвилями відкривається крамниця: там можна купувати печатки, покращувати їх та об’єднувати однакові.\nКарта щоразу випадкова. На кожній захований вхід у підземний світ, де є свої 20 хвиль і свій володар.\nПеремоги й досягнення відкривають нових героїв. Якщо вийти посеред забігу, його можна продовжити пізніше.",
-                                          "pl":  "Bohater atakuje sam, a ty unikasz salw i na każdym poziomie wybierasz ulepszenie. Między falami otwiera się sklep, w którym kupisz pieczęcie, ulepszysz je i połączysz jednakowe.\nMapa jest za każdym razem losowa. Każda ukrywa wejście do podziemi, które mają własne 20 fal i własnego władcę.\nZwycięstwa i osiągnięcia odblokowują nowych bohaterów. Przerwaną grę można dokończyć później.",
-                                          "ru":  "Герой атакует сам, а ты уклоняешься от залпов и на каждом уровне выбираешь улучшение. Между волнами открывается магазин: там можно покупать печати, улучшать их и объединять одинаковые.\nКарта каждый раз случайная. На каждой спрятан вход в подземный мир, где свои 20 волн и свой повелитель.\nПобеды и достижения открывают новых героев. Если выйти посреди забега, его можно продолжить позже."
+                                          "en":  "Your hero attacks automatically while you dodge volleys and pick an upgrade at every level. Between waves a shop opens, where you buy sigils, improve them and merge matching ones.\nThe map is random every run. Defeat all 20 bosses and you can leave victorious or go underground, where 20 much harder waves and the Lord of the Abyss are waiting.\nVictories and achievements unlock new heroes. If you leave in the middle of a run, you can continue it later.",
+                                          "uk":  "Герой атакує сам, а ти ухиляєшся від залпів і на кожному рівні обираєш покращення. Між хвилями відкривається крамниця: там можна купувати печатки, покращувати їх та об’єднувати однакові.\nКарта щоразу випадкова. Здолай усіх 20 босів, і зможеш вийти з перемогою або спуститися в підземелля, де чекають 20 набагато важчих хвиль і Володар безодні.\nПеремоги й досягнення відкривають нових героїв. Якщо вийти посеред забігу, його можна продовжити пізніше.",
+                                          "pl":  "Bohater atakuje sam, a ty unikasz salw i na każdym poziomie wybierasz ulepszenie. Między falami otwiera się sklep, w którym kupisz pieczęcie, ulepszysz je i połączysz jednakowe.\nMapa jest za każdym razem losowa. Pokonaj wszystkich 20 bossów, a potem wyjdź ze zwycięstwem albo zejdź do podziemi, gdzie czeka 20 znacznie trudniejszych fal i Władca Otchłani.\nZwycięstwa i osiągnięcia odblokowują nowych bohaterów. Przerwaną grę można dokończyć później.",
+                                          "ru":  "Герой атакует сам, а ты уклоняешься от залпов и на каждом уровне выбираешь улучшение. Между волнами открывается магазин: там можно покупать печати, улучшать их и объединять одинаковые.\nКарта каждый раз случайная. Победи всех 20 боссов, и сможешь выйти с победой или спуститься в подземелье, где ждут 20 гораздо более трудных волн и Повелитель бездны.\nПобеды и достижения открывают новых героев. Если выйти посреди забега, его можно продолжить позже."
                                       },
                       "features":  {
                                        "en":  [

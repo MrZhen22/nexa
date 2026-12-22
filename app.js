@@ -89,6 +89,7 @@
       warn: 'Если ставишь игру вручную из ZIP, Windows может её заблокировать, потому что у файла игры нет цифровой подписи. Через Nexa игру запускает подписанный движок Godot.'
     }
   };
+  var privacy = window.NEXA_PRIVACY;
   // English unless the visitor has chosen another language here.
   var lang;
   try { lang = localStorage.getItem('nexa-language'); } catch (e) { lang = null; }
@@ -192,7 +193,20 @@
       block(tr('needs'), el('div', {}, el('p', { text: of(g.requirements) }), el('p', { class: 'note', text: tr('warn') })))
     ].filter(Boolean));
   }
+  function policy() {
+    var p = privacy[lang];
+    document.title = p.title + ' · Nexa';
+    page.replaceChildren.apply(page, [
+      el('a', { class: 'back', href: '#/', text: '← ' + tr('back') }),
+      el('section', { class: 'policy' },
+        el('h1', { text: p.title }), el('p', { class: 'lead', text: p.lead }), el('p', { class: 'note', text: p.date }))
+    ].concat(p.parts.map(function (x) { return block(x[0], el('p', { text: x[1] })); }), [
+      el('p', { class: 'links' },
+        el('a', { href: 'https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement', rel: 'noopener', text: p.host }),
+        el('a', { href: 'https://github.com/MrZhen22/nexa/issues', rel: 'noopener', text: p.ask }))]));
+  }
   function draw(moved) {
+    document.getElementById('policy').textContent = privacy[lang].title;
     document.documentElement.lang = lang;
     picker.value = lang;
     picker.setAttribute('aria-label', tr('language'));
@@ -202,7 +216,8 @@
     get.href = data.installer.file;
     var id = location.hash.replace(/^#\/?/, '');
     var g = data.games.filter(function (x) { return x.id === id; })[0];
-    if (g) game(g);
+    if (id === 'privacy') policy();
+    else if (g) game(g);
     else if (id) page.replaceChildren(el('p', { class: 'lead', text: tr('missing') }), el('a', { class: 'back', href: '#/', text: '← ' + tr('back') }));
     else home();
     if (moved) { window.scrollTo(0, 0); page.focus({ preventScroll: true }); }
