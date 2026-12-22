@@ -7,8 +7,8 @@
     en: {
       news: 'What’s new', next: "What to do next", after: ["Open your Downloads folder, right-click Nexa.zip and choose “Extract All”.", "Open the Nexa folder that appears and start Nexa.exe.", "The Nexa icon will appear on your desktop. Next time, open Nexa from there."], ok: "Got it", language: 'Language', get: 'Download Nexa', title: 'Every game in one place',
       lead: 'Nexa is a small library for Windows. Choose a game, install it with one button and start it from your desktop.',
-      forWin: 'Windows 10 and 11, 64-bit', games: 'Games', open: 'Details', back: 'All games', install: 'Get it in Nexa', zip: 'Download ZIP',
-      hint: 'Open Nexa and choose {0}. Use the ZIP if you prefer to set the game up by hand.',
+      forWin: 'Windows 10 and 11, 64-bit', games: 'Games', open: 'Details', back: 'All games', install: 'Get it in Nexa',
+      hint: 'Open Nexa and choose {0}.',
       about: 'About', controls: 'Controls', needs: 'What you need', shots: 'Screenshots', version: 'Version', mb: 'MB',
       none: 'No games yet.', missing: 'There is no such game here.', close: 'Close', shot: 'Screenshot {0}',
       how: 'How to start', steps: [
@@ -23,13 +23,12 @@
         ['Why extract the archive first?', 'Nexa.exe needs the files next to it. Opened from inside the archive, it cannot find them.'],
         ['What is Nexa.exe?', 'It is the official, digitally signed Godot engine, unchanged. Nexa itself is the Nexa.pck file beside it, and games made with Godot run on the same engine.'],
         ['How do I remove everything?', 'Remove the games inside Nexa, then delete the Nexa folder.']],
-      warn: 'If you set the game up by hand from its ZIP, Windows may block it because the game file has no digital signature. In Nexa the game runs on the signed Godot engine.'
     },
     uk: {
       news: 'Що нового', next: "Що робити далі", after: ["Відкрий папку «Завантаження», натисни на Nexa.zip правою кнопкою й обери «Видобути все».", "Відкрий папку Nexa, що з’явилася, і запусти Nexa.exe.", "Значок Nexa сам з’явиться на робочому столі. Наступного разу відкривай її звідти."], ok: "Зрозуміло", language: 'Мова', get: 'Скачати Nexa', title: 'Усі ігри в одному місці',
       lead: 'Nexa – це невелика бібліотека ігор для Windows. Обери гру, встанови її однією кнопкою й запускай з робочого столу.',
-      forWin: 'Windows 10 і 11, 64-біт', games: 'Ігри', open: 'Детальніше', back: 'Усі ігри', install: 'Встановити через Nexa', zip: 'Скачати ZIP',
-      hint: 'Відкрий Nexa й обери {0}. ZIP потрібен, якщо хочеш поставити гру вручну.',
+      forWin: 'Windows 10 і 11, 64-біт', games: 'Ігри', open: 'Детальніше', back: 'Усі ігри', install: 'Встановити через Nexa',
+      hint: 'Відкрий Nexa й обери {0}.',
       about: 'Про гру', controls: 'Керування', needs: 'Що потрібно', shots: 'Знімки', version: 'Версія', mb: 'МБ',
       none: 'Ігор поки немає.', missing: 'Такої гри тут немає.', close: 'Закрити', shot: 'Знімок {0}',
       how: 'Як почати', steps: [
@@ -44,13 +43,12 @@
         ['Навіщо спершу розпаковувати архів?', 'Nexa.exe потрібні файли поруч. Якщо відкрити її прямо з архіву, вона їх не знайде.'],
         ['Що таке Nexa.exe?', 'Це офіційний рушій Godot із цифровим підписом, без змін. Сама Nexa лежить поруч у файлі Nexa.pck, а ігри на Godot запускає той самий рушій.'],
         ['Як усе видалити?', 'Видали ігри в Nexa, а потім папку Nexa.']],
-      warn: 'Якщо ставиш гру вручну із ZIP, Windows може її заблокувати, бо файл гри без цифрового підпису. Через Nexa гру запускає підписаний рушій Godot.'
     },
     pl: {
       news: 'Co nowego', next: "Co dalej", after: ["Otwórz folder Pobrane, kliknij Nexa.zip prawym przyciskiem i wybierz „Wyodrębnij wszystkie”.", "Otwórz folder Nexa, który się pojawi, i uruchom Nexa.exe.", "Ikona Nexy sama pojawi się na pulpicie. Następnym razem otwieraj Nexę stamtąd."], ok: "Rozumiem", language: 'Język', get: 'Pobierz Nexę', title: 'Wszystkie gry w jednym miejscu',
       lead: 'Nexa to mała biblioteka gier dla Windows. Wybierz grę, zainstaluj ją jednym przyciskiem i uruchamiaj z pulpitu.',
-      forWin: 'Windows 10 i 11, 64-bit', games: 'Gry', open: 'Szczegóły', back: 'Wszystkie gry', install: 'Zainstaluj przez Nexę', zip: 'Pobierz ZIP',
-      hint: 'Otwórz Nexę i wybierz {0}. ZIP przyda się, jeśli wolisz zainstalować grę ręcznie.',
+      forWin: 'Windows 10 i 11, 64-bit', games: 'Gry', open: 'Szczegóły', back: 'Wszystkie gry', install: 'Zainstaluj przez Nexę',
+      hint: 'Otwórz Nexę i wybierz {0}.',
       about: 'O grze', controls: 'Sterowanie', needs: 'Wymagania', shots: 'Zrzuty ekranu', version: 'Wersja', mb: 'MB',
       none: 'Na razie nie ma gier.', missing: 'Nie ma tu takiej gry.', close: 'Zamknij', shot: 'Zrzut ekranu {0}',
       how: 'Jak zacząć', steps: [
@@ -65,13 +63,12 @@
         ['Dlaczego najpierw trzeba rozpakować archiwum?', 'Nexa.exe potrzebuje plików obok siebie. Otwarta prosto z archiwum nie znajdzie ich.'],
         ['Czym jest Nexa.exe?', 'To oficjalny silnik Godot z podpisem cyfrowym, bez zmian. Sama Nexa to plik Nexa.pck obok, a gry zrobione w Godot działają na tym samym silniku.'],
         ['Jak wszystko usunąć?', 'Usuń gry w Nexie, a potem folder Nexa.']],
-      warn: 'Jeśli instalujesz grę ręcznie z pliku ZIP, Windows może ją zablokować, bo plik gry nie ma podpisu cyfrowego. W Nexie grę uruchamia podpisany silnik Godot.'
     },
     ru: {
       news: 'Что нового', next: "Что делать дальше", after: ["Открой папку «Загрузки», нажми на Nexa.zip правой кнопкой и выбери «Извлечь все».", "Открой появившуюся папку Nexa и запусти Nexa.exe.", "Значок Nexa сам появится на рабочем столе. В следующий раз открывай её оттуда."], ok: "Понятно", language: 'Язык', get: 'Скачать Nexa', title: 'Все игры в одном месте',
       lead: 'Nexa – это небольшая библиотека игр для Windows. Выбери игру, установи её одной кнопкой и запускай с рабочего стола.',
-      forWin: 'Windows 10 и 11, 64-бит', games: 'Игры', open: 'Подробнее', back: 'Все игры', install: 'Установить через Nexa', zip: 'Скачать ZIP',
-      hint: 'Открой Nexa и выбери {0}. ZIP нужен, если хочешь поставить игру вручную.',
+      forWin: 'Windows 10 и 11, 64-бит', games: 'Игры', open: 'Подробнее', back: 'Все игры', install: 'Установить через Nexa',
+      hint: 'Открой Nexa и выбери {0}.',
       about: 'Об игре', controls: 'Управление', needs: 'Что нужно', shots: 'Снимки', version: 'Версия', mb: 'МБ',
       none: 'Игр пока нет.', missing: 'Такой игры здесь нет.', close: 'Закрыть', shot: 'Снимок {0}',
       how: 'Как начать', steps: [
@@ -86,7 +83,6 @@
         ['Зачем сначала распаковывать архив?', 'Nexa.exe нужны файлы рядом. Если открыть её прямо из архива, она их не найдёт.'],
         ['Что такое Nexa.exe?', 'Это официальный движок Godot с цифровой подписью, без изменений. Сама Nexa лежит рядом в файле Nexa.pck, а игры на Godot запускает тот же движок.'],
         ['Как всё удалить?', 'Удали игры в Nexa, а затем папку Nexa.']],
-      warn: 'Если ставишь игру вручную из ZIP, Windows может её заблокировать, потому что у файла игры нет цифровой подписи. Через Nexa игру запускает подписанный движок Godot.'
     }
   };
   var privacy = window.NEXA_PRIVACY;
@@ -182,15 +178,14 @@
           el('h1', { text: g.title }),
           el('p', { class: 'lead', text: of(g.summary) }),
           el('div', { class: 'actions' },
-            el('a', { class: 'main', href: data.installer.file, download: '', text: tr('install') }),
-            el('a', { class: 'second', href: g.zip.file, download: '', text: tr('zip') + ' (' + g.zip.version + ', ' + size(g.zip.size) + ')' })),
+            el('a', { class: 'main', href: data.installer.file, download: '', text: tr('install') })),
           el('p', { class: 'note', text: facts(g) }),
           el('p', { class: 'note', text: tr('hint', g.title) }))),
       block(tr('about'), about),
       block(tr('shots'), shots),
       block(tr('news'), news(g)),
       block(tr('controls'), of(g.controls) ? el('p', { text: of(g.controls) }) : null),
-      block(tr('needs'), el('div', {}, el('p', { text: of(g.requirements) }), el('p', { class: 'note', text: tr('warn') })))
+      block(tr('needs'), el('p', { text: of(g.requirements) }))
     ].filter(Boolean));
   }
   function policy() {
