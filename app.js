@@ -5,7 +5,7 @@
   var LANGS = [['en', 'English'], ['uk', 'Українська'], ['pl', 'Polski'], ['ru', 'Русский']];
   var words = {
     en: {
-      language: 'Language', get: 'Download Nexa', title: 'Every game in one place',
+      news: 'What’s new', next: "What to do next", after: ["Open your Downloads folder, right-click Nexa.zip and choose “Extract All”.", "Open the Nexa folder that appears and start Nexa.exe.", "The Nexa icon will appear on your desktop. Next time, open Nexa from there."], ok: "Got it", language: 'Language', get: 'Download Nexa', title: 'Every game in one place',
       lead: 'Nexa is a small library for Windows. Choose a game, install it with one button and start it from your desktop.',
       forWin: 'Windows 10 and 11, 64-bit', games: 'Games', open: 'Details', back: 'All games', install: 'Get it in Nexa', zip: 'Download ZIP',
       hint: 'Open Nexa and choose {0}. Use the ZIP if you prefer to set the game up by hand.',
@@ -15,18 +15,18 @@
         ['Download and extract', 'Save the Nexa archive and extract all of it to an ordinary folder, such as Documents.'],
         ['Open Nexa.exe', 'You will see every available game with a short description and its size.'],
         ['Press Install', 'Nexa downloads the game, checks that the file is intact and puts a shortcut on your desktop.']],
-      can: 'What Nexa does', list: ['Installs and removes games with one button', 'Updates itself and your games each time you open it', 'Keeps your progress when you update or remove a game', 'Works in English, Ukrainian, Polish and Russian', 'Needs no account and no administrator rights'],
+      can: 'What Nexa does', list: ['Installs and removes games with one button', 'Updates itself and asks you to update a game when a new version is out', 'Keeps your progress when you update or remove a game', 'Works in English, Ukrainian, Polish and Russian', 'Needs no account and no administrator rights'],
       faq: 'Questions', qa: [
         ['Is it free?', 'Yes. Nexa and the games on this page are free to download.'],
         ['Do I need the internet?', 'Only to see the list of games and download them. Each game’s page says whether the game itself needs it.'],
-        ['Where are the games kept?', 'In the Games folder next to Nexa.exe. If you move the Nexa folder, open Nexa once and it will repair the shortcuts.'],
+        ['Where are the games kept?', 'In the Games folder next to Nexa.exe. You can choose another folder in Nexa’s settings. If you move the Nexa folder, open Nexa once and it will repair the shortcuts.'],
         ['Why extract the archive first?', 'Nexa.exe needs the files next to it. Opened from inside the archive, it cannot find them.'],
         ['What is Nexa.exe?', 'It is the official, digitally signed Godot engine, unchanged. Nexa itself is the Nexa.pck file beside it, and games made with Godot run on the same engine.'],
         ['How do I remove everything?', 'Remove the games inside Nexa, then delete the Nexa folder.']],
       warn: 'If you set the game up by hand from its ZIP, Windows may block it because the game file has no digital signature. In Nexa the game runs on the signed Godot engine.'
     },
     uk: {
-      language: 'Мова', get: 'Скачати Nexa', title: 'Усі ігри в одному місці',
+      news: 'Що нового', next: "Що робити далі", after: ["Відкрий папку «Завантаження», натисни на Nexa.zip правою кнопкою й обери «Видобути все».", "Відкрий папку Nexa, що з’явилася, і запусти Nexa.exe.", "Значок Nexa сам з’явиться на робочому столі. Наступного разу відкривай її звідти."], ok: "Зрозуміло", language: 'Мова', get: 'Скачати Nexa', title: 'Усі ігри в одному місці',
       lead: 'Nexa – це невелика бібліотека ігор для Windows. Обери гру, встанови її однією кнопкою й запускай з робочого столу.',
       forWin: 'Windows 10 і 11, 64-біт', games: 'Ігри', open: 'Детальніше', back: 'Усі ігри', install: 'Встановити через Nexa', zip: 'Скачати ZIP',
       hint: 'Відкрий Nexa й обери {0}. ZIP потрібен, якщо хочеш поставити гру вручну.',
@@ -36,18 +36,18 @@
         ['Скачай і розпакуй', 'Збережи архів Nexa й розпакуй його повністю у звичайну папку, наприклад у Документи.'],
         ['Відкрий Nexa.exe', 'Там буде список усіх ігор із коротким описом і розміром.'],
         ['Натисни «Встановити»', 'Nexa скачає гру, перевірить, чи файл цілий, і покладе ярлик на робочий стіл.']],
-      can: 'Що вміє Nexa', list: ['Встановлює й видаляє ігри однією кнопкою', 'Сама оновлює себе та встановлені ігри, коли її відкривають', 'Зберігає твій прогрес після оновлення чи видалення гри', 'Працює українською, англійською, польською та російською', 'Не потребує акаунта і прав адміністратора'],
+      can: 'Що вміє Nexa', list: ['Встановлює й видаляє ігри однією кнопкою', 'Сама оновлюється і просить оновити гру, коли виходить нова версія', 'Зберігає твій прогрес після оновлення чи видалення гри', 'Працює українською, англійською, польською та російською', 'Не потребує акаунта і прав адміністратора'],
       faq: 'Запитання', qa: [
         ['Це безкоштовно?', 'Так. Nexa та ігри на цій сторінці можна скачати безкоштовно.'],
         ['Чи потрібен інтернет?', 'Лише щоб побачити список ігор і скачати їх. Чи потрібен він самій грі, написано на її сторінці.'],
-        ['Де зберігаються ігри?', 'У папці Games поруч із Nexa.exe. Якщо перенесеш папку Nexa, відкрий програму один раз, і вона виправить ярлики.'],
+        ['Де зберігаються ігри?', 'У папці Games поруч із Nexa.exe. Іншу папку можна вибрати в налаштуваннях Nexa. Якщо перенесеш папку Nexa, відкрий програму один раз, і вона виправить ярлики.'],
         ['Навіщо спершу розпаковувати архів?', 'Nexa.exe потрібні файли поруч. Якщо відкрити її прямо з архіву, вона їх не знайде.'],
         ['Що таке Nexa.exe?', 'Це офіційний рушій Godot із цифровим підписом, без змін. Сама Nexa лежить поруч у файлі Nexa.pck, а ігри на Godot запускає той самий рушій.'],
         ['Як усе видалити?', 'Видали ігри в Nexa, а потім папку Nexa.']],
       warn: 'Якщо ставиш гру вручну із ZIP, Windows може її заблокувати, бо файл гри без цифрового підпису. Через Nexa гру запускає підписаний рушій Godot.'
     },
     pl: {
-      language: 'Język', get: 'Pobierz Nexę', title: 'Wszystkie gry w jednym miejscu',
+      news: 'Co nowego', next: "Co dalej", after: ["Otwórz folder Pobrane, kliknij Nexa.zip prawym przyciskiem i wybierz „Wyodrębnij wszystkie”.", "Otwórz folder Nexa, który się pojawi, i uruchom Nexa.exe.", "Ikona Nexy sama pojawi się na pulpicie. Następnym razem otwieraj Nexę stamtąd."], ok: "Rozumiem", language: 'Język', get: 'Pobierz Nexę', title: 'Wszystkie gry w jednym miejscu',
       lead: 'Nexa to mała biblioteka gier dla Windows. Wybierz grę, zainstaluj ją jednym przyciskiem i uruchamiaj z pulpitu.',
       forWin: 'Windows 10 i 11, 64-bit', games: 'Gry', open: 'Szczegóły', back: 'Wszystkie gry', install: 'Zainstaluj przez Nexę', zip: 'Pobierz ZIP',
       hint: 'Otwórz Nexę i wybierz {0}. ZIP przyda się, jeśli wolisz zainstalować grę ręcznie.',
@@ -57,18 +57,18 @@
         ['Pobierz i rozpakuj', 'Zapisz archiwum Nexa i rozpakuj je w całości do zwykłego folderu, na przykład do Dokumentów.'],
         ['Otwórz Nexa.exe', 'Zobaczysz listę gier z krótkim opisem i rozmiarem.'],
         ['Naciśnij „Zainstaluj”', 'Nexa pobierze grę, sprawdzi, czy plik jest cały, i umieści skrót na pulpicie.']],
-      can: 'Co potrafi Nexa', list: ['Instaluje i usuwa gry jednym przyciskiem', 'Po otwarciu sama aktualizuje siebie i zainstalowane gry', 'Zachowuje postępy po aktualizacji lub usunięciu gry', 'Działa po polsku, angielsku, ukraińsku i rosyjsku', 'Nie wymaga konta ani uprawnień administratora'],
+      can: 'Co potrafi Nexa', list: ['Instaluje i usuwa gry jednym przyciskiem', 'Sama się aktualizuje i prosi o aktualizację gry, gdy jest nowa wersja', 'Zachowuje postępy po aktualizacji lub usunięciu gry', 'Działa po polsku, angielsku, ukraińsku i rosyjsku', 'Nie wymaga konta ani uprawnień administratora'],
       faq: 'Pytania', qa: [
         ['Czy to jest darmowe?', 'Tak. Nexę i gry z tej strony można pobrać za darmo.'],
         ['Czy potrzebny jest internet?', 'Tylko do wyświetlenia listy gier i ich pobrania. Na stronie gry jest informacja, czy ona sama go potrzebuje.'],
-        ['Gdzie są zapisane gry?', 'W folderze Games obok Nexa.exe. Po przeniesieniu folderu Nexa otwórz program raz, a naprawi skróty.'],
+        ['Gdzie są zapisane gry?', 'W folderze Games obok Nexa.exe. Inny folder możesz wybrać w ustawieniach Nexy. Po przeniesieniu folderu Nexa otwórz program raz, a naprawi skróty.'],
         ['Dlaczego najpierw trzeba rozpakować archiwum?', 'Nexa.exe potrzebuje plików obok siebie. Otwarta prosto z archiwum nie znajdzie ich.'],
         ['Czym jest Nexa.exe?', 'To oficjalny silnik Godot z podpisem cyfrowym, bez zmian. Sama Nexa to plik Nexa.pck obok, a gry zrobione w Godot działają na tym samym silniku.'],
         ['Jak wszystko usunąć?', 'Usuń gry w Nexie, a potem folder Nexa.']],
       warn: 'Jeśli instalujesz grę ręcznie z pliku ZIP, Windows może ją zablokować, bo plik gry nie ma podpisu cyfrowego. W Nexie grę uruchamia podpisany silnik Godot.'
     },
     ru: {
-      language: 'Язык', get: 'Скачать Nexa', title: 'Все игры в одном месте',
+      news: 'Что нового', next: "Что делать дальше", after: ["Открой папку «Загрузки», нажми на Nexa.zip правой кнопкой и выбери «Извлечь все».", "Открой появившуюся папку Nexa и запусти Nexa.exe.", "Значок Nexa сам появится на рабочем столе. В следующий раз открывай её оттуда."], ok: "Понятно", language: 'Язык', get: 'Скачать Nexa', title: 'Все игры в одном месте',
       lead: 'Nexa – это небольшая библиотека игр для Windows. Выбери игру, установи её одной кнопкой и запускай с рабочего стола.',
       forWin: 'Windows 10 и 11, 64-бит', games: 'Игры', open: 'Подробнее', back: 'Все игры', install: 'Установить через Nexa', zip: 'Скачать ZIP',
       hint: 'Открой Nexa и выбери {0}. ZIP нужен, если хочешь поставить игру вручную.',
@@ -78,11 +78,11 @@
         ['Скачай и распакуй', 'Сохрани архив Nexa и распакуй его целиком в обычную папку, например в Документы.'],
         ['Открой Nexa.exe', 'Там будет список всех игр с коротким описанием и размером.'],
         ['Нажми «Установить»', 'Nexa скачает игру, проверит, что файл цел, и положит ярлык на рабочий стол.']],
-      can: 'Что умеет Nexa', list: ['Устанавливает и удаляет игры одной кнопкой', 'Сама обновляет себя и установленные игры при открытии', 'Сохраняет прогресс после обновления или удаления игры', 'Работает на русском, английском, украинском и польском', 'Не требует аккаунта и прав администратора'],
+      can: 'Что умеет Nexa', list: ['Устанавливает и удаляет игры одной кнопкой', 'Сама обновляется и просит обновить игру, когда выходит новая версия', 'Сохраняет прогресс после обновления или удаления игры', 'Работает на русском, английском, украинском и польском', 'Не требует аккаунта и прав администратора'],
       faq: 'Вопросы', qa: [
         ['Это бесплатно?', 'Да. Nexa и игры на этой странице можно скачать бесплатно.'],
         ['Нужен ли интернет?', 'Только чтобы увидеть список игр и скачать их. Нужен ли он самой игре, написано на её странице.'],
-        ['Где хранятся игры?', 'В папке Games рядом с Nexa.exe. Если перенесёшь папку Nexa, открой программу один раз, и она исправит ярлыки.'],
+        ['Где хранятся игры?', 'В папке Games рядом с Nexa.exe. Другую папку можно выбрать в настройках Nexa. Если перенесёшь папку Nexa, открой программу один раз, и она исправит ярлыки.'],
         ['Зачем сначала распаковывать архив?', 'Nexa.exe нужны файлы рядом. Если открыть её прямо из архива, она их не найдёт.'],
         ['Что такое Nexa.exe?', 'Это официальный движок Godot с цифровой подписью, без изменений. Сама Nexa лежит рядом в файле Nexa.pck, а игры на Godot запускает тот же движок.'],
         ['Как всё удалить?', 'Удали игры в Nexa, а затем папку Nexa.']],
@@ -147,6 +147,14 @@
       block(tr('faq'), faq));
   }
   function block(title, body) { return body ? el('section', { class: 'block' }, el('h2', { text: title }), body) : null; }
+  function news(g) {
+    var body = el('div', { class: 'news' });
+    (g.changes || []).forEach(function (c) {
+      var rows = c && of(c.list);
+      if (rows && rows.length) { body.appendChild(el('h3', { text: tr('version') + ' ' + c.version })); body.appendChild(bullets(rows)); }
+    });
+    return body.childNodes.length ? body : null;
+  }
   function game(g) {
     document.title = g.title + ' · Nexa';
     var list = of(g.features), shots = null, about = el('div', {});
@@ -174,11 +182,12 @@
           el('p', { class: 'lead', text: of(g.summary) }),
           el('div', { class: 'actions' },
             el('a', { class: 'main', href: data.installer.file, download: '', text: tr('install') }),
-            el('a', { class: 'second', href: g.file, download: '', text: tr('zip') })),
+            el('a', { class: 'second', href: g.zip.file, download: '', text: tr('zip') + ' (' + g.zip.version + ', ' + size(g.zip.size) + ')' })),
           el('p', { class: 'note', text: facts(g) }),
           el('p', { class: 'note', text: tr('hint', g.title) }))),
       block(tr('about'), about),
       block(tr('shots'), shots),
+      block(tr('news'), news(g)),
       block(tr('controls'), of(g.controls) ? el('p', { text: of(g.controls) }) : null),
       block(tr('needs'), el('div', {}, el('p', { text: of(g.requirements) }), el('p', { class: 'note', text: tr('warn') })))
     ].filter(Boolean));
@@ -203,6 +212,16 @@
     try { localStorage.setItem('nexa-language', lang); } catch (e) { /* private mode */ }
     draw(false);
   };
+  // The archive has to be extracted first, so say what to do while it downloads.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || a.getAttribute('href') !== data.installer.file) return;
+    var next = document.getElementById('next'), list = el('ol', {}), ok = el('button', { type: 'button', class: 'main', text: tr('ok') });
+    words[lang].after.forEach(function (s) { list.appendChild(el('li', { text: s })); });
+    ok.onclick = function () { next.close(); };
+    next.replaceChildren(el('h2', { text: tr('next') }), list, ok);
+    if (!next.open) next.showModal();
+  });
   viewer.onclick = function (e) { if (e.target === viewer) viewer.close(); };
   window.addEventListener('hashchange', function () { draw(true); });
   draw(false);

@@ -2,29 +2,124 @@ window.NEXA={
     "name":  "Nexa",
     "installer":  {
                       "file":  "https://github.com/MrZhen22/nexa/releases/download/files/Nexa.zip",
-                      "version":  "2.0.0",
-                      "size":  76914659,
-                      "sha256":  "562415c2a1b5ea723c59f6500aeb28d8aa58f6d57e1132c55a2e1d6ed67ce86b"
+                      "version":  "2.1.0",
+                      "size":  76920910,
+                      "sha256":  "dba206da68c1c5853fa8fc55d0aabc326699b1993d2713fd018a97d75e5426ac"
                   },
     "app":  {
                 "file":  "nexa.pck",
-                "version":  "2.0.0",
+                "version":  "2.1.0",
                 "engine":  "4.5",
-                "size":  48552,
-                "sha256":  "86b5149bf226144d65699947c7f4541b84eeabccc678c18bd75fda41a00a797d"
+                "size":  54792,
+                "sha256":  "6f1ddfd0b1efacf25f2032cc2af9390abf62c6559a9e1ce56aac5fe192925e5f"
             },
     "games":  [
                   {
                       "id":  "lumenwake",
                       "title":  "LUMENWAKE",
-                      "version":  "1.2.0",
-                      "exe":  "LUMENWAKE.exe",
+                      "version":  "1.2.1",
+                      "exe":  {
+
+                              },
                       "pack":  "LUMENWAKE.pck",
                       "engine":  "4.5",
                       "icon":  "games/lumenwake/icon.ico",
-                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.2.0.zip",
-                      "size":  40877757,
-                      "sha256":  "bbbdc89fce6d9624abc1ca4c9250e14ddb91c39f9ab4d7470e1ed09ffa929b6a",
+                      "file":  "games/lumenwake/lumenwake-1.2.1-nexa.zip",
+                      "size":  6973922,
+                      "sha256":  "14cb384709daa08174caa5f6002fa68e6de83bf8982baf4bb3e2e64d2b7ea98b",
+                      "zip":  {
+                                  "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.2.0.zip",
+                                  "version":  "1.2.0",
+                                  "size":  40879698
+                              },
+                      "changes":  [
+                                      {
+                                          "version":  "1.2.1",
+                                          "list":  {
+                                                       "en":  [
+                                                                  "The game now shows its own icon on the Windows taskbar"
+                                                              ],
+                                                       "uk":  [
+                                                                  "На панелі задач Windows тепер видно значок гри"
+                                                              ],
+                                                       "pl":  [
+                                                                  "Na pasku zadań Windows widać teraz ikonę gry"
+                                                              ],
+                                                       "ru":  [
+                                                                  "На панели задач Windows теперь виден значок игры"
+                                                              ]
+                                                   }
+                                      },
+                                      {
+                                          "version":  "1.2.0",
+                                          "list":  {
+                                                       "en":  [
+                                                                  "12 maps, and the game draws a random one for every run",
+                                                                  "A hidden entrance to an underground world on every map, with 20 waves of its own",
+                                                                  "7 new underground bosses, 27 bosses in all",
+                                                                  "Every boss has its own mechanic, and some fire lasers",
+                                                                  "Each boss phase adds a new ability, and a few bosses recover health",
+                                                                  "Bosses arrive with a shield and guards, and the horde speeds up as the boss weakens",
+                                                                  "Bosses above ground grow stronger after you have been below",
+                                                                  "8 new heroes, unlocked by victories and achievements",
+                                                                  "You can continue an unfinished run from the menu",
+                                                                  "New bosses in the collection, opened once you defeat them",
+                                                                  "The shop shows what an ability does, its rank and what the next upgrade improves",
+                                                                  "Optional panel with your hero’s stats during a run",
+                                                                  "New icons in the pause menu",
+                                                                  "Enemy bullets no longer vanish without dealing damage"
+                                                              ],
+                                                       "uk":  [
+                                                                  "12 карт, і для кожного забігу гра обирає випадкову",
+                                                                  "На кожній карті захований вхід у підземний світ зі своїми 20 хвилями",
+                                                                  "7 нових підземних босів, разом їх тепер 27",
+                                                                  "У кожного боса своя механіка, деякі стріляють лазерами",
+                                                                  "Кожна фаза боса додає нову здібність, а кілька босів відновлюють здоров’я",
+                                                                  "Бос з’являється під щитом і з охороною, а що він слабший, то швидші вороги",
+                                                                  "Боси нагорі стають сильнішими після того, як ти побуваєш під землею",
+                                                                  "8 нових героїв за перемоги й досягнення",
+                                                                  "Незавершений забіг можна продовжити з меню",
+                                                                  "Нові боси в колекції, відкриваються після перемоги над ними",
+                                                                  "У крамниці видно, що робить здібність, її ранг і що дасть наступне покращення",
+                                                                  "Панель характеристик героя під час гри, вмикається в налаштуваннях",
+                                                                  "Нові значки в меню паузи",
+                                                                  "Ворожі кулі більше не зникають без шкоди"
+                                                              ],
+                                                       "pl":  [
+                                                                  "12 map, a gra losuje jedną na każdą rozgrywkę",
+                                                                  "Na każdej mapie ukryte wejście do podziemi z własnymi 20 falami",
+                                                                  "7 nowych podziemnych bossów, razem jest ich 27",
+                                                                  "Każdy boss ma własną mechanikę, a niektóre strzelają laserami",
+                                                                  "Każda faza bossa dodaje nową zdolność, a kilka bossów odnawia zdrowie",
+                                                                  "Boss pojawia się z tarczą i strażą, a im jest słabszy, tym szybsi są wrogowie",
+                                                                  "Bossy na powierzchni są silniejsze po twojej wizycie pod ziemią",
+                                                                  "8 nowych bohaterów za zwycięstwa i osiągnięcia",
+                                                                  "Przerwaną rozgrywkę można kontynuować z menu",
+                                                                  "Nowe bossy w kolekcji, odblokowywane po ich pokonaniu",
+                                                                  "Sklep pokazuje działanie zdolności, jej rangę i efekt kolejnego ulepszenia",
+                                                                  "Panel statystyk bohatera podczas gry, włączany w ustawieniach",
+                                                                  "Nowe ikony w menu pauzy",
+                                                                  "Pociski wrogów nie znikają już bez zadania obrażeń"
+                                                              ],
+                                                       "ru":  [
+                                                                  "12 карт, и для каждого забега игра выбирает случайную",
+                                                                  "На каждой карте спрятан вход в подземный мир со своими 20 волнами",
+                                                                  "7 новых подземных боссов, всего их теперь 27",
+                                                                  "У каждого босса своя механика, некоторые стреляют лазерами",
+                                                                  "Каждая фаза босса добавляет новую способность, а несколько боссов восстанавливают здоровье",
+                                                                  "Босс появляется под щитом и с охраной, а чем он слабее, тем быстрее враги",
+                                                                  "Боссы наверху становятся сильнее после того, как ты побываешь под землёй",
+                                                                  "8 новых героев за победы и достижения",
+                                                                  "Незаконченный забег можно продолжить из меню",
+                                                                  "Новые боссы в коллекции, открываются после победы над ними",
+                                                                  "В магазине видно, что делает способность, её ранг и что даст следующее улучшение",
+                                                                  "Панель характеристик героя во время игры, включается в настройках",
+                                                                  "Новые значки в меню паузы",
+                                                                  "Вражеские пули больше не исчезают без урона"
+                                                              ]
+                                                   }
+                                      }
+                                  ],
                       "cover":  "games/lumenwake/cover.jpg",
                       "shots":  [
                                     "games/lumenwake/shots/01-Lumenwake.jpg",

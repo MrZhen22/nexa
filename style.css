@@ -68,6 +68,15 @@ select{font:inherit;color:inherit;cursor:pointer}
 .band{padding-block:10px 64px}
 .block>ul{margin-top:0}
 .block>div>p+p{margin-top:14px}
+#next{margin:auto;width:min(92vw,520px);max-width:none;height:fit-content;padding:30px;border:1px solid var(--edge);border-radius:18px;background:#150d24;color:#f2ecff}
+#next::backdrop{background:rgba(5,2,10,.75)}
+#next h2{margin:0 0 16px}
+#next ol{margin:0 0 24px;padding-left:22px}
+#next li{margin:0 0 12px;line-height:1.5}
+#next li::marker{color:var(--violet);font-weight:600}
+#next button{border:0;font:inherit;font-weight:600;cursor:pointer}
+.news h3{font-size:19px;margin:0 0 10px}
+.news ul+h3{margin-top:26px}
 .faq details{border-bottom:1px solid var(--edge);max-width:46em}
 .faq summary{cursor:pointer;padding-block:15px;font-weight:600}
 .faq summary::marker{color:var(--violet)}
