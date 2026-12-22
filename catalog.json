@@ -17,17 +17,42 @@
                   {
                       "id":  "lumenwake",
                       "title":  "LUMENWAKE",
-                      "version":  "1.3.6",
+                      "version":  "1.3.7",
                       "exe":  {
 
                               },
                       "pack":  "LUMENWAKE.pck",
                       "engine":  "4.5",
                       "icon":  "games/lumenwake/icon.ico",
-                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.3.6-nexa.zip",
-                      "size":  6991538,
-                      "sha256":  "42a5f5ab11a575b9309501f06dc82c8434292c01438e6006a7da1d3ddc5d2264",
+                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.3.7-nexa.zip",
+                      "size":  6991075,
+                      "sha256":  "e50951147517658bd5a7777c5b1d9fc719226e8d022fbddd3c440bc47edc658d",
                       "changes":  [
+                                      {
+                                          "version":  "1.3.7",
+                                          "list":  {
+                                                       "en":  [
+                                                                  "The last boss on the surface is easier on every difficulty: less health, weaker attacks, longer pauses between them",
+                                                                  "The last boss underground is easier in the same way",
+                                                                  "The last bosses follow one attack with another only in their late phases"
+                                                              ],
+                                                       "uk":  [
+                                                                  "Останній бос на поверхні легший на кожній складності: менше здоров’я, слабші атаки, довші паузи між ними",
+                                                                  "Останній бос підземелля так само став легшим",
+                                                                  "Дві атаки поспіль останні боси роблять лише в пізніх фазах"
+                                                              ],
+                                                       "pl":  [
+                                                                  "Ostatni boss na powierzchni jest łatwiejszy na każdym poziomie: mniej zdrowia, słabsze ataki, dłuższe przerwy między nimi",
+                                                                  "Ostatni boss podziemi też jest łatwiejszy",
+                                                                  "Dwa ataki z rzędu ostatni bossowie wykonują tylko w późnych fazach"
+                                                              ],
+                                                       "ru":  [
+                                                                  "Последний босс на поверхности легче на каждой сложности: меньше здоровья, слабее атаки, длиннее паузы между ними",
+                                                                  "Последний босс подземелья тоже стал легче",
+                                                                  "Две атаки подряд последние боссы делают только в поздних фазах"
+                                                              ]
+                                                   }
+                                      },
                                       {
                                           "version":  "1.3.6",
                                           "list":  {
