@@ -17,17 +17,38 @@ window.NEXA={
                   {
                       "id":  "lumenwake",
                       "title":  "LUMENWAKE",
-                      "version":  "1.3.4",
+                      "version":  "1.3.5",
                       "exe":  {
 
                               },
                       "pack":  "LUMENWAKE.pck",
                       "engine":  "4.5",
                       "icon":  "games/lumenwake/icon.ico",
-                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.3.4-nexa.zip",
-                      "size":  6988505,
-                      "sha256":  "ad7599e60520ab5cfe38a75a17d8b432ff06ffa4c109512c041f7038adb6ed41",
+                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.3.5-nexa.zip",
+                      "size":  6988610,
+                      "sha256":  "b3a1381ab903ef3dfe7e31da0f5e7b91f6986ec3d570981cd459edfbac4a381d",
                       "changes":  [
+                                      {
+                                          "version":  "1.3.5",
+                                          "list":  {
+                                                       "en":  [
+                                                                  "Level-up cards show real values: what you have now and what you will get, for example damage 10.4 → 11.4",
+                                                                  "The cards say what each number means: damage per hit, attacks per second, coins per spark"
+                                                              ],
+                                                       "uk":  [
+                                                                  "Картки нового рівня показують справжні числа: скільки є зараз і скільки стане, наприклад урон 10.4 → 11.4",
+                                                                  "На картках написано, що означає число: урон за удар, удари за секунду, монети за іскру"
+                                                              ],
+                                                       "pl":  [
+                                                                  "Karty nowego poziomu pokazują prawdziwe wartości: ile masz teraz i ile będzie, na przykład obrażenia 10.4 → 11.4",
+                                                                  "Na kartach widać, co oznacza liczba: obrażenia ciosu, ataki na sekundę, monety za iskrę"
+                                                              ],
+                                                       "ru":  [
+                                                                  "Карточки нового уровня показывают настоящие числа: сколько есть сейчас и сколько станет, например урон 10.4 → 11.4",
+                                                                  "На карточках написано, что означает число: урон за удар, удары в секунду, монеты за искру"
+                                                              ]
+                                                   }
+                                      },
                                       {
                                           "version":  "1.3.4",
                                           "list":  {
