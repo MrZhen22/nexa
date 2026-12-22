@@ -2,16 +2,16 @@
     "name":  "Nexa",
     "installer":  {
                       "file":  "https://github.com/MrZhen22/nexa/releases/download/files/Nexa.zip",
-                      "version":  "2.2.0",
-                      "size":  76930612,
-                      "sha256":  "a527385b6fb2256d10c23adcb8b004004350aba869c4d67fd59437ab6b5a93a0"
+                      "version":  "2.3.0",
+                      "size":  76973619,
+                      "sha256":  "3ff6b540301fc843e30e9fe26fdda9ca268450808ff6e01c427a70f4b2ee736d"
                   },
     "app":  {
                 "file":  "nexa.pck",
-                "version":  "2.2.0",
+                "version":  "2.3.0",
                 "engine":  "4.5",
-                "size":  69116,
-                "sha256":  "ced835cb1d56949a2cb9599d82b29e643646ca982f7b162e58c30c6828a35622"
+                "size":  121188,
+                "sha256":  "b90f61da03c53fd0d51f42dac22b36f3d02d7c9205dd0158929f86895a9bf046"
             },
     "games":  [
                   {

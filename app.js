@@ -15,7 +15,7 @@
         ['Download and extract', 'Save the Nexa archive and extract all of it to an ordinary folder, such as Documents.'],
         ['Open Nexa.exe', 'You will see every available game with a short description and its size.'],
         ['Press Install', 'Nexa downloads the game, checks that the file is intact and puts a shortcut on your desktop.']],
-      can: 'What Nexa does', list: ['Installs and removes games with one button', 'Updates itself and asks you to update a game when a new version is out', 'Keeps your progress when you update or remove a game', 'Works in English, Ukrainian, Polish and Russian', 'Needs no account and no administrator rights'],
+      can: 'What Nexa does', list: ['Installs and removes games with one button', 'Updates itself and asks you to update a game when a new version is out', 'Keeps your progress when you update or remove a game', 'Works in English, Ukrainian, Polish and Russian', 'Lets you sign in with your email or Google; needs no administrator rights'],
       faq: 'Questions', qa: [
         ['Is it free?', 'Yes. Nexa and the games on this page are free to download.'],
         ['Do I need the internet?', 'Only to see the list of games and download them. Each game’s page says whether the game itself needs it.'],
@@ -35,7 +35,7 @@
         ['Скачай і розпакуй', 'Збережи архів Nexa й розпакуй його повністю у звичайну папку, наприклад у Документи.'],
         ['Відкрий Nexa.exe', 'Там буде список усіх ігор із коротким описом і розміром.'],
         ['Натисни «Встановити»', 'Nexa скачає гру, перевірить, чи файл цілий, і покладе ярлик на робочий стіл.']],
-      can: 'Що вміє Nexa', list: ['Встановлює й видаляє ігри однією кнопкою', 'Сама оновлюється і просить оновити гру, коли виходить нова версія', 'Зберігає твій прогрес після оновлення чи видалення гри', 'Працює українською, англійською, польською та російською', 'Не потребує акаунта і прав адміністратора'],
+      can: 'Що вміє Nexa', list: ['Встановлює й видаляє ігри однією кнопкою', 'Сама оновлюється і просить оновити гру, коли виходить нова версія', 'Зберігає твій прогрес після оновлення чи видалення гри', 'Працює українською, англійською, польською та російською', 'Вхід за поштою або через Google; прав адміністратора не потребує'],
       faq: 'Запитання', qa: [
         ['Це безкоштовно?', 'Так. Nexa та ігри на цій сторінці можна скачати безкоштовно.'],
         ['Чи потрібен інтернет?', 'Лише щоб побачити список ігор і скачати їх. Чи потрібен він самій грі, написано на її сторінці.'],
@@ -55,7 +55,7 @@
         ['Pobierz i rozpakuj', 'Zapisz archiwum Nexa i rozpakuj je w całości do zwykłego folderu, na przykład do Dokumentów.'],
         ['Otwórz Nexa.exe', 'Zobaczysz listę gier z krótkim opisem i rozmiarem.'],
         ['Naciśnij „Zainstaluj”', 'Nexa pobierze grę, sprawdzi, czy plik jest cały, i umieści skrót na pulpicie.']],
-      can: 'Co potrafi Nexa', list: ['Instaluje i usuwa gry jednym przyciskiem', 'Sama się aktualizuje i prosi o aktualizację gry, gdy jest nowa wersja', 'Zachowuje postępy po aktualizacji lub usunięciu gry', 'Działa po polsku, angielsku, ukraińsku i rosyjsku', 'Nie wymaga konta ani uprawnień administratora'],
+      can: 'Co potrafi Nexa', list: ['Instaluje i usuwa gry jednym przyciskiem', 'Sama się aktualizuje i prosi o aktualizację gry, gdy jest nowa wersja', 'Zachowuje postępy po aktualizacji lub usunięciu gry', 'Działa po polsku, angielsku, ukraińsku i rosyjsku', 'Logowanie e-mailem lub przez Google; nie wymaga uprawnień administratora'],
       faq: 'Pytania', qa: [
         ['Czy to jest darmowe?', 'Tak. Nexę i gry z tej strony można pobrać za darmo.'],
         ['Czy potrzebny jest internet?', 'Tylko do wyświetlenia listy gier i ich pobrania. Na stronie gry jest informacja, czy ona sama go potrzebuje.'],
@@ -75,7 +75,7 @@
         ['Скачай и распакуй', 'Сохрани архив Nexa и распакуй его целиком в обычную папку, например в Документы.'],
         ['Открой Nexa.exe', 'Там будет список всех игр с коротким описанием и размером.'],
         ['Нажми «Установить»', 'Nexa скачает игру, проверит, что файл цел, и положит ярлык на рабочий стол.']],
-      can: 'Что умеет Nexa', list: ['Устанавливает и удаляет игры одной кнопкой', 'Сама обновляется и просит обновить игру, когда выходит новая версия', 'Сохраняет прогресс после обновления или удаления игры', 'Работает на русском, английском, украинском и польском', 'Не требует аккаунта и прав администратора'],
+      can: 'Что умеет Nexa', list: ['Устанавливает и удаляет игры одной кнопкой', 'Сама обновляется и просит обновить игру, когда выходит новая версия', 'Сохраняет прогресс после обновления или удаления игры', 'Работает на русском, английском, украинском и польском', 'Вход по почте или через Google; права администратора не нужны'],
       faq: 'Вопросы', qa: [
         ['Это бесплатно?', 'Да. Nexa и игры на этой странице можно скачать бесплатно.'],
         ['Нужен ли интернет?', 'Только чтобы увидеть список игр и скачать их. Нужен ли он самой игре, написано на её странице.'],
@@ -195,7 +195,7 @@
       el('a', { class: 'back', href: '#/', text: '← ' + tr('back') }),
       el('section', { class: 'policy' },
         el('h1', { text: p.title }), el('p', { class: 'lead', text: p.lead }), el('p', { class: 'note', text: p.date }))
-    ].concat(p.parts.map(function (x) { return block(x[0], el('p', { text: x[1] })); }), [
+    ].concat(p.parts.map(function (x) { return block(x[0], el('p', { class: 'lines', text: x[1] })); }), [
       el('p', { class: 'links' },
         el('a', { href: 'https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement', rel: 'noopener', text: p.host }),
         el('a', { href: 'https://github.com/MrZhen22/nexa/issues', rel: 'noopener', text: p.ask }))]));
