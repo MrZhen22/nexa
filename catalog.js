@@ -17,17 +17,50 @@ window.NEXA={
                   {
                       "id":  "lumenwake",
                       "title":  "LUMENWAKE",
-                      "version":  "1.3.5",
+                      "version":  "1.3.6",
                       "exe":  {
 
                               },
                       "pack":  "LUMENWAKE.pck",
                       "engine":  "4.5",
                       "icon":  "games/lumenwake/icon.ico",
-                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.3.5-nexa.zip",
-                      "size":  6988610,
-                      "sha256":  "b3a1381ab903ef3dfe7e31da0f5e7b91f6986ec3d570981cd459edfbac4a381d",
+                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.3.6-nexa.zip",
+                      "size":  6991538,
+                      "sha256":  "42a5f5ab11a575b9309501f06dc82c8434292c01438e6006a7da1d3ddc5d2264",
                       "changes":  [
+                                      {
+                                          "version":  "1.3.6",
+                                          "list":  {
+                                                       "en":  [
+                                                                  "A boss now arrives with a wave of enemies from all sides, away from the boss",
+                                                                  "Every boss phase opens with a new attack, and attacks grow stronger with each phase. No phase can be skipped any more",
+                                                                  "Bosses that heal now heal in every phase, more each time",
+                                                                  "Shop sigils deal less damage and recharge longer. Sigils and their upgrades cost more",
+                                                                  "The last surface boss: the safe circle is twice as wide, enemies are fewer and weaker"
+                                                              ],
+                                                       "uk":  [
+                                                                  "Разом із босом приходить хвиля ворогів з усіх боків, а не біля самого боса",
+                                                                  "Кожна фаза боса починається новою атакою, і з кожною фазою атаки сильніші. Пропустити фазу більше не можна",
+                                                                  "Боси, які лікуються, тепер лікуються в кожній фазі, щоразу більше",
+                                                                  "Печатки з крамниці завдають менше шкоди й довше перезаряджаються. Печатки та їхнє покращення коштують дорожче",
+                                                                  "Останній бос на поверхні: безпечне коло вдвічі ширше, ворогів менше, і вони слабші"
+                                                              ],
+                                                       "pl":  [
+                                                                  "Razem z bossem nadciąga fala wrogów ze wszystkich stron, z dala od bossa",
+                                                                  "Każda faza bossa zaczyna się nowym atakiem, a ataki są coraz silniejsze. Fazy nie da się już pominąć",
+                                                                  "Bossowie, którzy się leczą, robią to teraz w każdej fazie, za każdym razem mocniej",
+                                                                  "Pieczęcie ze sklepu zadają mniej obrażeń i dłużej się ładują. Pieczęcie i ich ulepszenia kosztują więcej",
+                                                                  "Ostatni boss na powierzchni: bezpieczny krąg jest dwa razy szerszy, wrogów jest mniej i są słabsi"
+                                                              ],
+                                                       "ru":  [
+                                                                  "Вместе с боссом приходит волна врагов со всех сторон, а не возле самого босса",
+                                                                  "Каждая фаза босса начинается новой атакой, и с каждой фазой атаки сильнее. Пропустить фазу больше нельзя",
+                                                                  "Боссы, которые лечатся, теперь лечатся в каждой фазе, каждый раз больше",
+                                                                  "Печати из магазина наносят меньше урона и дольше перезаряжаются. Печати и их улучшение стоят дороже",
+                                                                  "Последний босс на поверхности: безопасный круг вдвое шире, врагов меньше, и они слабее"
+                                                              ]
+                                                   }
+                                      },
                                       {
                                           "version":  "1.3.5",
                                           "list":  {
