@@ -24,7 +24,7 @@ window.NEXA={
                       "pack":  "LUMENWAKE.pck",
                       "engine":  "4.5",
                       "icon":  "games/lumenwake/icon.ico",
-                      "file":  "games/lumenwake/lumenwake-1.3.1-nexa.zip",
+                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.3.1-nexa.zip",
                       "size":  6987003,
                       "sha256":  "94ede2dafed1c602c2c0ad5b84b1aed2367249a25be120221cd72815eb31f3b8",
                       "changes":  [
