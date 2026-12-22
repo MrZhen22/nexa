@@ -17,17 +17,42 @@
                   {
                       "id":  "lumenwake",
                       "title":  "LUMENWAKE",
-                      "version":  "1.3.1",
+                      "version":  "1.3.2",
                       "exe":  {
 
                               },
                       "pack":  "LUMENWAKE.pck",
                       "engine":  "4.5",
                       "icon":  "games/lumenwake/icon.ico",
-                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.3.1-nexa.zip",
-                      "size":  6987003,
-                      "sha256":  "94ede2dafed1c602c2c0ad5b84b1aed2367249a25be120221cd72815eb31f3b8",
+                      "file":  "https://github.com/MrZhen22/nexa/releases/download/files/lumenwake-1.3.2-nexa.zip",
+                      "size":  6987252,
+                      "sha256":  "85b837bd1506fb6ea1629010c684f469bb42ec66c9ffbc27366e9f0e140390d9",
                       "changes":  [
+                                      {
+                                          "version":  "1.3.2",
+                                          "list":  {
+                                                       "en":  [
+                                                                  "NIVA and CINDER now unlock underground on Normal or Hard",
+                                                                  "NOX unlocks only on Hard, but 15 underground waves are enough",
+                                                                  "Heroes you already have stay unlocked"
+                                                              ],
+                                                       "uk":  [
+                                                                  "NIVA і CINDER тепер відкриваються в підземеллі від складності «Норма»",
+                                                                  "NOX відкривається лише на складності «Важко», зате вистачить 15 підземних хвиль",
+                                                                  "Уже відкриті герої залишаються"
+                                                              ],
+                                                       "pl":  [
+                                                                  "NIVA i CINDER odblokujesz teraz w podziemiach od poziomu Normalny",
+                                                                  "NOX odblokujesz tylko na poziomie Trudny, ale wystarczy 15 podziemnych fal",
+                                                                  "Odblokowani już bohaterowie zostają"
+                                                              ],
+                                                       "ru":  [
+                                                                  "NIVA и CINDER теперь открываются в подземелье от сложности «Норма»",
+                                                                  "NOX открывается только на сложности «Тяжело», зато хватит 15 подземных волн",
+                                                                  "Уже открытые герои остаются"
+                                                              ]
+                                                   }
+                                      },
                                       {
                                           "version":  "1.3.1",
                                           "list":  {
